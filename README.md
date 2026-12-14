@@ -1,5 +1,5 @@
 # Cyberframe
-AI-powered cybersecurity incident simulator that generates attack scenarios and maps them to real frameworks (NIST, ISO/IEC, OWASP, CIS).
+AI-powered cybersecurity incident simulator that generates attack scenarios and maps them to real frameworks (NIST, OWASP, CIS).
 
 ## Overview
 Cyberframe is a Jupyter Notebook application built for MIST4600 (Computer Programming in Business) at the University of Georgia. You select a type of cyberattack, and the tool uses an API key from OpenRouter to generate a plain-language explanation and a fictional incident scenario, then analyzes which real-world cybersecurity frameworks apply and why.

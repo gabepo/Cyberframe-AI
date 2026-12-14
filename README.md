@@ -11,7 +11,6 @@ Cyberframe is a Jupyter Notebook application built for MIST4600 (Computer Progra
 - Generates a layman's terms explanation of the attack and a fictional incident scenario
 - Maps the scenario to relevant entries across four major industry frameworks:
   - NIST CSF 2.0 and NIST RMF
-  - ISO/IEC 27001:2022 and ISO/IEC 27002
   - CIS Controls v8
   - OWASP Top 10 (2021)
 - Two-agent architecture: one agent generates the scenario, the other performs the framework analysis

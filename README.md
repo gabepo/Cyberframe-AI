@@ -42,4 +42,4 @@ Phishing, Ransomware, Malware, SQL Injection, Cross-Site Scripting, Brute Force,
 - OpenRouter API
 
 ## Notes
-Framework reference data (CIS, ISO/IEC, NIST, OWASP entries) was summarized with the use of an LLM
+Framework reference data (CIS, NIST, OWASP entries) was summarized with the use of an LLM
